@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://www.threads.net/@danieltsai04"><img alt="Threads" src="https://img.shields.io/badge/Threads-@danieltsai04-000000?style=flat-square&logo=threads&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/shih-hao-tsai-66b3b51b4/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Shih--Hao_Tsai-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="https://www.bigdatayear.com/"><img alt="Website" src="https://img.shields.io/badge/web-bigdatayear.com-f97316?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <img alt="Location" src="https://img.shields.io/badge/based_in-Taiwan-0f172a?style=flat-square">
   <img alt="Open to" src="https://img.shields.io/badge/open_to-AI_engineering_roles-16a34a?style=flat-square">
@@ -17,23 +18,23 @@ I came to code from **industrial design** and **digital marketing**, so I start 
 My working rule: **an agent's mistake should only happen once.** Every correction becomes a check that can only get stricter. That idea runs through most of what's pinned below.
 
 ```yaml
-now:        In-house AI engineer at a healthcare clinic — ERP, OCR evals, agent ops
-building:   Agent Skills and tooling for Claude Code · Codex · Devin
-believes:   evals > vibes · drafts before writes · fail closed · humans sign off
-outside:    Kaggle top 3.2% · TOEIC 935 · writing about applied AI for 6k+ readers on Threads
+now:      AI engineer at a healthcare clinic (ERP, OCR evals, agent ops)
+building: Agent Skills for Claude Code, Codex and Devin
+believes: evals > vibes · drafts first · fail closed · humans sign off
+also:     Kaggle top 3.2% · TOEIC 935 · 6k+ readers on Threads
 ```
 
 ---
 
 ### 🛠️ Open source
 
-| Project | What it does | |
+| Project | What it does | Stack |
 |---|---|---|
-| [**ratchet-skills**](https://github.com/danieltsai0423/ratchet-skills) | Agent Skills that turn every correction into a check that only tightens. Works in Claude Code, Codex and Devin CLI on Windows, macOS and Linux. | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| [**goose-slack-agents**](https://github.com/danieltsai0423/goose-slack-agents) | *Goose Office*: a pixel-art office where Claude and Codex lead an AI team. Task desk, staff who review each other, and a Slack bridge. | ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| [**gitrecord**](https://github.com/danieltsai0423/gitrecord) | Local GitHub activity analytics: multi-account reviews, weekly goals, privacy-aware exports. No CLI or token pasting. | ![TS](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
-| [**Production-AI-SDD-Skill-Pack**](https://github.com/danieltsai0423/Production-AI-SDD-Skill-Pack) | Risk-tiered spec-driven development for coding agents: AI contracts, evals, reliability gates, rollback. | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| [**tibo-beg**](https://github.com/danieltsai0423/tibo-beg) | *Beg Board*: a live leaderboard of people begging for a Codex reset. Durable Objects, WebSockets, a daily auto-post to X. Built for fun. | ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| [**ratchet-skills**](https://github.com/danieltsai0423/ratchet-skills) | Agent Skills that turn every correction into a check that only tightens. Works in Claude Code, Codex and Devin CLI on Windows, macOS and Linux. | Python |
+| [**goose-slack-agents**](https://github.com/danieltsai0423/goose-slack-agents) | *Goose Office*: a pixel-art office where Claude and Codex lead an AI team. Task desk, staff who review each other, and a Slack bridge. | JavaScript |
+| [**gitrecord**](https://github.com/danieltsai0423/gitrecord) | Local GitHub activity analytics: multi-account reviews, weekly goals, privacy-aware exports. No CLI or token pasting. | TypeScript |
+| [**Production-AI-SDD-Skill-Pack**](https://github.com/danieltsai0423/Production-AI-SDD-Skill-Pack) | Risk-tiered spec-driven development for coding agents: AI contracts, evals, reliability gates, rollback. | Python |
+| [**tibo-beg**](https://github.com/danieltsai0423/tibo-beg) | *Beg Board*: a live leaderboard of people begging for a Codex reset. Durable Objects, WebSockets, a daily auto-post to X. Built for fun. | JavaScript |
 
 ### 🏥 Shipped in production <sub>(private, described at a high level)</sub>
 
