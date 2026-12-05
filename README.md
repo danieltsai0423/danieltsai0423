@@ -45,7 +45,7 @@ also:     Kaggle top 3.2% · TOEIC 935 · 6k+ readers on Threads
 
 ---
 
-### 🧰 Toolbox
+### 🔧 Toolbox
 
 **Agents & LLMs** &nbsp;
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
@@ -72,7 +72,7 @@ also:     Kaggle top 3.2% · TOEIC 935 · 6k+ readers on Threads
 
 ---
 
-### 🧭 How I build with agents
+### 📐 How I build with agents
 
 1. **Spec → plan → tasks.** The agent gets a contract before it gets a keyboard.
 2. **Measure, then choose.** Models ship on a labeled eval set, not on a demo.
