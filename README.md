@@ -34,7 +34,6 @@ also:     Kaggle top 3.2% · TOEIC 935 · 6k+ readers on Threads
 | [**goose-slack-agents**](https://github.com/danieltsai0423/goose-slack-agents) | *Goose Office*: a pixel-art office where Claude and Codex lead an AI team. Task desk, staff who review each other, and a Slack bridge. | JavaScript |
 | [**gitrecord**](https://github.com/danieltsai0423/gitrecord) | Local GitHub activity analytics: multi-account reviews, weekly goals, privacy-aware exports. No CLI or token pasting. | TypeScript |
 | [**Production-AI-SDD-Skill-Pack**](https://github.com/danieltsai0423/Production-AI-SDD-Skill-Pack) | Risk-tiered spec-driven development for coding agents: AI contracts, evals, reliability gates, rollback. | Python |
-| [**tibo-beg**](https://github.com/danieltsai0423/tibo-beg) | *Beg Board*: a live leaderboard of people begging for a Codex reset. Durable Objects, WebSockets, a daily auto-post to X. Built for fun. | JavaScript |
 
 ### 🏥 Shipped in production <sub>(private, described at a high level)</sub>
 
