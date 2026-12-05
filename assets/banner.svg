@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Daniel Tsai, AI Engineer. I build agents that check their own work.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1f2937" stroke-width="1"/>
+    </pattern>
+    <clipPath id="typing">
+      <rect x="64" y="196" height="40" width="0">
+        <animate attributeName="width" from="0" to="720" dur="2.6s" begin="0.6s" fill="freeze" calcMode="spline" keySplines="0.4 0 0.2 1" keyTimes="0;1"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)" opacity="0.55"/>
+
+  <!-- window chrome -->
+  <circle cx="40" cy="34" r="6" fill="#ef4444"/>
+  <circle cx="60" cy="34" r="6" fill="#f59e0b"/>
+  <circle cx="80" cy="34" r="6" fill="#22c55e"/>
+  <text x="108" y="39" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#64748b">~/danieltsai0423 — zsh</text>
+
+  <!-- name -->
+  <text x="64" y="118" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="#f8fafc">Daniel Tsai</text>
+  <rect x="64" y="134" width="120" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="64" y="172" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#cbd5e1">AI Engineer · Agent systems · Industrial designer turned builder</text>
+
+  <!-- typed line -->
+  <g clip-path="url(#typing)">
+    <text x="64" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" fill="#fbbf24"><tspan fill="#22c55e">$</tspan> ship agents that check their own work_</text>
+  </g>
+
+  <!-- ratchet motif -->
+  <g transform="translate(1010 150)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="0;0;30;30;60;60;90" keyTimes="0;0.2;0.3;0.5;0.6;0.8;1" dur="6s" repeatCount="indefinite"/>
+      <circle r="78" fill="none" stroke="#334155" stroke-width="2"/>
+      <path d="M0-92 L14-72 L-6-72Z M46-80 L50-56 L32-64Z M80-46 L66-26 L60-46Z M92 0 L72 14 L72-6Z M80 46 L56 50 L64 32Z M46 80 L26 66 L46 60Z M0 92 L-14 72 L6 72Z M-46 80 L-50 56 L-32 64Z M-80 46 L-66 26 L-60 46Z M-92 0 L-72-14 L-72 6Z M-80-46 L-56-50 L-64-32Z M-46-80 L-26-66 L-46-60Z" fill="url(#accent)"/>
+      <circle r="62" fill="#0f172a" stroke="#f97316" stroke-width="2"/>
+    </g>
+    <text y="-6" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#94a3b8">corrections</text>
+    <text y="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#f8fafc">only tighten</text>
+  </g>
+</svg>
