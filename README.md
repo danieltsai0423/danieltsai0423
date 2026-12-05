@@ -83,4 +83,11 @@ also:     Kaggle top 3.2% · TOEIC 935 · 6k+ readers on Threads
 
 ---
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danieltsai0423/danieltsai0423/output/snake-dark.svg">
+    <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/danieltsai0423/danieltsai0423/output/snake.svg">
+  </picture>
+</p>
+
 <p align="center"><sub>Building in Taiwan 🇹🇼 · Happy to talk about agent reliability, evals and AI in real operations.</sub></p>
